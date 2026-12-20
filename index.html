@@ -68,23 +68,26 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
 <div class="card"><div class="steps"><div class="step"><div><b>Review your content</b><p>You check the draft and provide feedback within the agreed revision limit.</p></div></div></div></div>
 </div></div></section>
 
-<section<form id="requestForm">
-<div class="cta"><div class="kicker">Let's get started</div><h2>Tell us what your business needs.</h2><p>Use the request form below. It is a demo form until a real, adult-managed form destination is connected.</p></div>
-<div style="height:25px"></div>
-<form id="requestForm">
-<div class="form-grid">
-<label>Your name<input name="name" autocomplete="name" required placeholder="Name"></label>
-<label>Business name<input name="business" required placeholder="Business name"></label>
-<label>Business email<input name="email" type="email" required placeholder="you@business.com"></label>
-<label>Business type<select name="type"><option>Barbershop</option><option>Auto detailing</option><option>Restaurant</option><option>Clothing brand</option><option>Other</option></select></label>
-</div>
-<label>Package you're interested in<select name="package"><option>Not sure yet</option><option>Mini — $35</option><option>Weekly — $75</option><option>Monthly — $225</option></select></label>
-<label>What would you like help with?<textarea name="details" required placeholder="Tell us about your business and the content you need."></textarea></label>
-<p class="notice">Demo only: this form does not send or store orders. Before publishing, connect it to a Google Form or another form service managed with a parent/guardian. Do not enter sensitive or payment information here.</p>
-<button class="btn" type="submit">Preview request</button>
-<p class="hint" id="formStatus" aria-live="polite"></p>
-</form>
-</div></section>
+
+<section id="order">
+  <div class="wrap">
+    <div class="cta">
+      <div class="kicker">Let's get started</div>
+      <h2>Tell us what your business needs.</h2>
+      <p>Choose your SocialSpark service and submit your order request.</p>
+
+      <form id="requestForm">
+        <a class="btn"
+           href="https://docs.google.com/forms/d/e/1FAIpQLScuX-l-R5MCQAby1CT2jswxTsYvvsY3h46ZpD2v-ExS0WpKgQ/viewform?usp=header"
+           target="_blank"
+           rel="noopener">
+          Place Your Order
+        </a>
+      </form>
+    </div>
+  </div>
+</section>
+ 
 </main>
 <footer><div class="wrap foot"><div><b>SocialSpark Studio</b><br>Create · Engage · Grow</div><div>Independent starter brand concept · No client results or endorsements claimed.</div><div><a href="#home">Back to top ↑</a></div></div></footer>
 <script>

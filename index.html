@@ -69,6 +69,40 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
 </div></div></section>
 
 
+<!-- Paste this section inside <main>, immediately BEFORE <section id="order">. -->
+<section id="portfolio" class="socialspark-portfolio">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Sample concepts</div>
+      <h2>Creative ideas for local businesses.</h2>
+      <p>Practice concepts by SocialSpark Studio — not paid client projects or performance claims.</p>
+    </div>
+    <div class="portfolio-grid">
+      <article class="portfolio-card"><div class="portfolio-art barber-art"><span>BARBERSHOP</span><strong>FRESH CUTS.<br>FRESH CONFIDENCE.</strong><small>BOOK YOUR NEXT CUT</small></div><h3>Barbershop promo</h3><p>Appointment-focused post concept with a clear call to action.</p></article>
+      <article class="portfolio-card"><div class="portfolio-art food-art"><span>RESTAURANT</span><strong>GOOD FOOD.<br>GOOD MOOD.</strong><small>STOP IN TODAY</small></div><h3>Restaurant feature</h3><p>Menu spotlight concept for a featured item.</p></article>
+      <article class="portfolio-card"><div class="portfolio-art gym-art"><span>FITNESS</span><strong>SHOW UP.<br>GET STRONGER.</strong><small>ASK ABOUT A TRIAL</small></div><h3>Fitness motivation</h3><p>Motivational post concept with a simple next step.</p></article>
+    </div>
+  </div>
+</section>
+<style>
+.socialspark-portfolio{padding:64px 0;background:#080d17;color:#f5f8ff}
+.socialspark-portfolio .wrap{width:min(1100px,90%);margin:auto}
+.socialspark-portfolio .section-head{max-width:680px;margin:0 0 26px}
+.socialspark-portfolio .kicker{color:#168cff;font-weight:700;text-transform:uppercase;letter-spacing:2px}
+.socialspark-portfolio h2{font-size:clamp(2rem,4vw,3rem);margin:8px 0}
+.socialspark-portfolio p{color:#aab7ca}
+.socialspark-portfolio .portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.socialspark-portfolio .portfolio-card{background:#101a2b;border:1px solid #263c5b;border-radius:14px;padding:12px;overflow:hidden}
+.socialspark-portfolio .portfolio-art{min-height:190px;border-radius:9px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg,#102e55,#07101d 70%)}
+.socialspark-portfolio .portfolio-art span{font-size:.75rem;letter-spacing:2px;color:#70baff}
+.socialspark-portfolio .portfolio-art strong{font-size:clamp(1.4rem,3vw,2rem);line-height:1.02;color:white}
+.socialspark-portfolio .portfolio-art small{font-weight:800;color:#70baff}
+.socialspark-portfolio .food-art{background:linear-gradient(135deg,#63300d,#111827 75%)}
+.socialspark-portfolio .gym-art{background:linear-gradient(135deg,#283746,#080d17 75%)}
+.socialspark-portfolio h3{margin:14px 0 4px}
+.socialspark-portfolio .portfolio-card p{margin:0 0 8px}
+@media(max-width:700px){.socialspark-portfolio .portfolio-grid{grid-template-columns:1fr}}
+</style>
 <section id="order">
   <div class="wrap">
     <div class="cta">

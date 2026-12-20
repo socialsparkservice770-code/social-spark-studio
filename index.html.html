@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SocialSpark Studio creates social media content for local businesses.">
+<title>SocialSpark Studio | Create. Engage. Grow.</title>
+<style>
+:root{--bg:#080d17;--panel:#101a2b;--blue:#168cff;--cyan:#55c4ff;--white:#f5f8ff;--muted:#aab7ca;--line:#22344e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(8,13,23,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.25rem;font-weight:900;letter-spacing:-.6px}.brand b{color:var(--blue)}.brand small{display:block;font-size:.55rem;letter-spacing:5px;color:var(--muted);text-align:center;margin-top:-4px}
+nav{display:flex;gap:22px;color:var(--muted);font-size:.9rem}nav a:hover{color:white}.btn{display:inline-block;background:linear-gradient(100deg,#0877ef,#23a8ff);padding:12px 20px;border-radius:9px;font-weight:800;color:white;border:0;cursor:pointer;box-shadow:0 8px 24px #0877ef33}.btn.alt{background:transparent;border:1px solid #398bd4;box-shadow:none}
+.hero{padding:90px 0 75px;background:radial-gradient(ellipse at 80% 15%,#0c4c8c55,transparent 40%),linear-gradient(135deg,#080d17,#0d1727)}
+.kicker{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(2.8rem,7vw,5.4rem);line-height:1.02;letter-spacing:-3px;max-width:780px;margin:18px 0}.hero h1 span{color:var(--blue)}.lead{max-width:600px;color:var(--muted);font-size:1.12rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-note{margin-top:42px;color:#8292aa;font-size:.85rem}
+section{padding:72px 0}.section-head{max-width:650px;margin-bottom:30px}.section-head h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:8px 0 12px;letter-spacing:-1px}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}.icon{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:#0877ef22;color:var(--cyan);font-size:1.3rem}.card h3{margin:14px 0 6px}.card p{color:var(--muted);margin:0;font-size:.95rem}.samples{background:#0b1321}.sample{min-height:220px;border-radius:15px;overflow:hidden;position:relative;padding:22px;display:flex;flex-direction:column;justify-content:end;border:1px solid #2a4160;background:linear-gradient(145deg,#132c49,#080d17)}.sample:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 20%,#168cff88,transparent 35%)}.sample>*{position:relative}.sample .label{font-size:.7rem;letter-spacing:2px;color:#8bd5ff;font-weight:800}.sample h3{font-size:1.55rem;line-height:1.05;margin:8px 0}.sample p{font-size:.85rem;color:#c5d4e7;margin:0}.price{font-size:2rem;font-weight:900;margin:10px 0}.price span{font-size:.85rem;color:var(--muted);font-weight:500}.featured{border-color:#168cff;box-shadow:0 0 0 1px #168cff33}.featured-tag{display:inline-block;color:#8bd5ff;font-size:.7rem;font-weight:800;letter-spacing:1px}.card ul{padding-left:18px;color:var(--muted);font-size:.9rem}.card li{margin:7px 0}.steps{counter-reset:step}.step{display:flex;gap:15px;margin:18px 0}.step:before{counter-increment:step;content:counter(step);flex:0 0 36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#0877ef;color:white;font-weight:900}.cta{background:linear-gradient(120deg,#0d3159,#101a2b);border:1px solid #24517c;border-radius:20px;padding:38px;text-align:center}.cta h2{font-size:2.2rem;line-height:1.1;margin:0 0 12px}.cta p{color:var(--muted);max-width:570px;margin:0 auto 22px}
+form{display:grid;gap:13px;max-width:700px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}label{display:grid;gap:6px;font-size:.85rem;color:#d5e0ef}input,select,textarea{width:100%;padding:13px;border-radius:9px;border:1px solid #31435c;background:#0a1220;color:white;font:inherit}textarea{min-height:120px;resize:vertical}.hint{font-size:.8rem;color:var(--muted)}.notice{padding:14px;border:1px solid #5a4b22;background:#2a2414;border-radius:10px;color:#f2d99a;font-size:.86rem}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){nav{display:none}.grid{grid-template-columns:1fr}.hero{padding:65px 0 55px}.form-grid{grid-template-columns:1fr}.cta{padding:28px 18px}.card{padding:20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home">Social<b>Spark</b><small>STUDIO</small></a>
+<nav><a href="#services">Services</a><a href="#work">Examples</a><a href="#pricing">Packages</a><a href="#order">Order</a></nav>
+<a class="btn" href="#order">Get started</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="kicker">Create · Engage · Grow</div>
+<h1>Make your business <span>stand out.</span></h1>
+<p class="lead">SocialSpark Studio helps local businesses show up online with clear, eye-catching social media content and consistent ideas.</p>
+<div class="actions"><a class="btn" href="#order">Request a quote</a><a class="btn alt" href="#work">See sample concepts</a></div>
+<p class="hero-note">Social media content concepts for small businesses. Friendly, practical and built around your brand.</p>
+</div></section>
+
+<section id="services"><div class="wrap">
+<div class="section-head"><div class="kicker">What we do</div><h2>Content that gives your page a plan.</h2><p>Start with a small project and choose the services that make sense for your business.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">✦</div><h3>Social post design</h3><p>Branded graphics and promotional post concepts for your feed.</p></div>
+<div class="card"><div class="icon">✎</div><h3>Caption writing</h3><p>Clear captions and calls to action that explain your offer.</p></div>
+<div class="card"><div class="icon">▦</div><h3>Content planning</h3><p>A simple calendar with post ideas to help you stay consistent.</p></div>
+</div></div></section>
+
+<section class="samples" id="work"><div class="wrap">
+<div class="section-head"><div class="kicker">Sample concepts</div><h2>Different businesses. One clear style.</h2><p>These are illustrative design directions, not paid client work or real endorsements.</p></div>
+<div class="grid">
+<div class="sample">
+  <div class="label">BARBERSHOP CONCEPT</div>
+  <img src="barbershop-sample.png" alt="Barbershop promotional design" style="display:block;position:relative;width:100%;height:auto;max-height:340px;object-fit:contain;border-radius:12px;margin:12px 0;">
+  <h3>FRESH CUT.<br>FRESH CONFIDENCE.</h3>
+  <p>Promote services and make booking information easy to find.</p>
+</div>
+<div class="sample"><div class="label">AUTO DETAILING CONCEPT</div><h3>BRING BACK<br>THE SHINE.</h3><p>Highlight service options with clear, bold visuals.</p></div>
+<div class="sample"><div class="label">RESTAURANT CONCEPT</div><h3>GOOD FOOD.<br>GOOD COMPANY.</h3><p>Showcase menu items and share current business updates.</p></div>
+</div></div></section>
+
+<section id="pricing"><div class="wrap">
+<div class="section-head"><div class="kicker">Simple starting packages</div><h2>Choose a place to start.</h2><p>These are proposed introductory prices. Final scope and price are confirmed before work begins.</p></div>
+<div class="grid">
+<div class="card"><h3>Mini</h3><div class="price">$35 <span>/ project</span></div><ul><li>5 caption ideas</li><li>5 post prompts</li><li>One small revision round</li></ul><a class="btn alt" href="#order">Ask about Mini</a></div>
+<div class="card featured"><div class="featured-tag">POPULAR STARTER</div><h3>Weekly</h3><div class="price">$75 <span>/ project</span></div><ul><li>3 simple post graphics</li><li>3 captions</li><li>1 story idea</li><li>One small revision round</li></ul><a class="btn" href="#order">Ask about Weekly</a></div>
+<div class="card"><h3>Monthly</h3><div class="price">$225 <span>/ project</span></div><ul><li>12 post graphics</li><li>12 captions</li><li>4 story ideas</li><li>Content calendar</li></ul><a class="btn alt" href="#order">Ask about Monthly</a></div>
+</div><p class="hint">No subscription is implied. Agree on deliverables, timing, revisions and payment arrangements before accepting an order.</p>
+</div></section>
+
+<section><div class="wrap">
+<div class="section-head"><div class="kicker">How it works</div><h2>A straightforward process.</h2></div>
+<div class="grid">
+<div class="card"><div class="steps"><div class="step"><div><b>Send a request</b><p>Tell us about your business and what you need.</p></div></div></div></div>
+<div class="card"><div class="steps"><div class="step"><div><b>Confirm the project</b><p>We agree on the package, deadline and details before starting.</p></div></div></div></div>
+<div class="card"><div class="steps"><div class="step"><div><b>Review your content</b><p>You check the draft and provide feedback within the agreed revision limit.</p></div></div></div></div>
+</div></div></section>
+
+
+<section id="order">. -->
+<section id="portfolio" class="socialspark-portfolio">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Sample concepts</div>
+      <h2>Creative ideas for local businesses.</h2>
+      <p>Practice concepts by SocialSpark Studio — not paid client projects or performance claims.</p>
+    </div>
+    <div class="portfolio-grid">
+      <article class="portfolio-card"><div class="portfolio-art barber-art"><span>BARBERSHOP</span><strong>FRESH CUTS.<br>FRESH CONFIDENCE.</strong><small>BOOK YOUR NEXT CUT</small></div><h3>Barbershop promo</h3><p>Appointment-focused post concept with a clear call to action.</p></article>
+      <article class="portfolio-card"><div class="portfolio-art food-art"><span>RESTAURANT</span><strong>GOOD FOOD.<br>GOOD MOOD.</strong><small>STOP IN TODAY</small></div><h3>Restaurant feature</h3><p>Menu spotlight concept for a featured item.</p></article>
+      <article class="portfolio-card"><div class="portfolio-art gym-art"><span>FITNESS</span><strong>SHOW UP.<br>GET STRONGER.</strong><small>ASK ABOUT A TRIAL</small></div><h3>Fitness motivation</h3><p>Motivational post concept with a simple next step.</p></article>
+    </div>
+  </div>
+</section>
+<style>
+.socialspark-portfolio{padding:64px 0;background:#080d17;color:#f5f8ff}
+.socialspark-portfolio .wrap{width:min(1100px,90%);margin:auto}
+.socialspark-portfolio .section-head{max-width:680px;margin:0 0 26px}
+.socialspark-portfolio .kicker{color:#168cff;font-weight:700;text-transform:uppercase;letter-spacing:2px}
+.socialspark-portfolio h2{font-size:clamp(2rem,4vw,3rem);margin:8px 0}
+.socialspark-portfolio p{color:#aab7ca}
+.socialspark-portfolio .portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.socialspark-portfolio .portfolio-card{background:#101a2b;border:1px solid #263c5b;border-radius:14px;padding:12px;overflow:hidden}
+.socialspark-portfolio .portfolio-art{min-height:190px;border-radius:9px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg,#102e55,#07101d 70%)}
+.socialspark-portfolio .portfolio-art span{font-size:.75rem;letter-spacing:2px;color:#70baff}
+.socialspark-portfolio .portfolio-art strong{font-size:clamp(1.4rem,3vw,2rem);line-height:1.02;color:white}
+.socialspark-portfolio .portfolio-art small{font-weight:800;color:#70baff}
+.socialspark-portfolio .food-art{background:linear-gradient(135deg,#63300d,#111827 75%)}
+.socialspark-portfolio .gym-art{background:linear-gradient(135deg,#283746,#080d17 75%)}
+.socialspark-portfolio h3{margin:14px 0 4px}
+.socialspark-portfolio .portfolio-card p{margin:0 0 8px}
+@media(max-width:700px){.socialspark-portfolio .portfolio-grid{grid-template-columns:1fr}}
+</style>
+<section id="order">
+  <div class="wrap">
+    <div class="cta">
+      <div class="kicker">Let's get started</div>
+      <h2>Tell us what your business needs.</h2>
+      <p>Choose your SocialSpark service and submit your order request.</p>
+
+      <div>
+        <a class="btn"
+           href="https://docs.google.com/forms/d/e/1FAIpQLScuX-l-R5MCQAby1CT2jswxTsYvvsY3h46ZpD2v-ExS0WpKgQ/viewform?usp=header"
+           target="_blank"
+           rel="noopener">
+          Place Your Order
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+</main>
+<footer><div class="wrap foot"><div><b>SocialSpark Studio</b><br>Create · Engage · Grow</div><div>Independent starter brand concept · No client results or endorsements claimed.</div><div><a href="#home">Back to top ↑</a></div></div></footer>
+
+</body></html>
